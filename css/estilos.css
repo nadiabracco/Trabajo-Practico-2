@@ -1058,6 +1058,53 @@ footer a:hover {
 }
 
 
+/* ==========================================
+   DISCOGRAFÍA
+========================================== */
+
+.musica-discografia {
+    margin-top: 60px;
+}
+
+.discografia-intro {
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.disco-item {
+    text-align: left;
+}
+
+.disco-enlace {
+    display: block;
+    overflow: hidden;
+}
+
+.disco-portada {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.disco-enlace:hover .disco-portada {
+    transform: scale(1.04);
+}
+
+.disco-nombre {
+    margin-top: 12px;
+    margin-bottom: 3px;
+    font-weight: 600;
+}
+
+.disco-anio {
+    font-size: 14px;
+    color: #7662B0;
+    margin-bottom: 0;
+}
+
+
 /* ADAPTACIÓN PARA TABLET Y COMPUTADORA */
 
 @media (min-width: 768px) {
