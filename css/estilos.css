@@ -444,11 +444,7 @@ footer a:hover {
 /* CIERRE */
 
 .historia-cierre {
-    max-width: 1200px;
-    margin: 70px auto 30px;
-    padding: 25px 0;
     border-top: 1px solid #CFC9E9;
-    text-align: left;
 }
 
 /* =================================
@@ -773,6 +769,93 @@ footer a:hover {
     padding: 25px 0;
 }
 
+
+/* ==========================================
+   DISCOGRAFÍA
+========================================== */
+
+.musica-discografia {
+    margin-top: 60px;
+}
+
+.discografia-intro {
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.disco-item {
+    text-align: left;
+}
+
+.disco-enlace {
+    display: block;
+    overflow: hidden;
+}
+
+.disco-portada {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.disco-enlace:hover .disco-portada {
+    transform: scale(1.04);
+}
+
+.disco-nombre {
+    margin-top: 12px;
+    margin-bottom: 3px;
+    font-weight: 600;
+}
+
+.disco-anio {
+    font-size: 14px;
+    color: #7662B0;
+    margin-bottom: 0;
+}
+
+
+/* ==========================================
+   COLABORACIONES
+========================================== */
+
+.musica-colaboraciones {
+    margin-top: 60px;
+}
+
+.colaboracion-item {
+    text-align: left;
+}
+
+.colaboracion-bloque {
+    height: 100%;
+}
+
+.colaboracion-imagen {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 18px;
+}
+
+.colaboracion-bloque h3 {
+    margin-bottom: 10px;
+}
+
+.colaboracion-bloque p {
+    line-height: 1.7;
+}
+
+/* ==========================================
+   CIERRE DE MÚSICA
+========================================== */
+
+.musica-cierre {
+    border-top: 1px solid #CFC9E9;
+}
 
 /* ADAPTACIÓN PARA TABLET Y COMPUTADORA */
 
