@@ -607,382 +607,98 @@ footer a:hover {
         padding: 1.5rem;
     }
 }
+/* =================================
+   EVOLUCIÓN ESTÉTICA
+================================= */
+/* ENCABEZADO */
 
-
-/* ==========================================
-   ARCHIVO VISUAL / GORILLAZ
-========================================== */
-
-/* INTRODUCCION */
-
-.av-intro {
-    margin-top: 45px;
-    margin-bottom: 45px;
+.evolucion-intro {
+    margin-bottom: 50px;
 }
 
-.av-intro h1 {
-    margin-bottom: 16px;
-}
-
-.av-intro p {
-    line-height: 1.7;
-}
-
-
-/* FILTROS */
-
-.av-filtros {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-bottom: 30px;
-}
-
-.av-filtros-titulo {
-    font-size: 11px;
-    letter-spacing: 1px;
-    margin: 0 8px 0 0;
-    color: #51416a;
-}
-
-.av-boton {
-    border: 1px solid #8001FF;
-    border-radius: 0;
-    padding: 9px 13px;
-    background-color: transparent;
-    color: #8001FF;
-    font-size: 13px;
-    transition: 0.3s;
-}
-
-.av-boton:hover {
-    background-color: #e8dcfa;
-    color: #8001FF;
-    border-color: #8001FF;
-}
-
-.av-boton.activo {
-    background-color: #8001FF;
-    color: white;
-    border-color: #8001FF;
-}
-
-
-/* GALERIA */
-
-.av-galeria {
-    align-items: start;
-    margin-bottom: 40px;
-}
-
-.av-item {
-    transition: opacity 0.3s;
-}
-
-/* Separación irregular de las fichas */
-
-.av-item:nth-child(2) {
-    margin-top: 55px;
-}
-
-.av-item:nth-child(3) {
-    margin-top: -15px;
-}
-
-.av-item:nth-child(4) {
-    margin-top: 35px;
-}
-
-
-/* FICHAS */
-
-.av-ficha {
-    display: block;
-    position: relative;
+.evolucion-numero {
+    font-size: 14px;
+    letter-spacing: 0;
+    text-transform: uppercase;
     color: #171324;
-    text-decoration: none;
+    margin-bottom: 12px;
+}
+
+.evolucion-intro h1 {
+    color: #8001FF;
+    font-size: clamp(26px, 3.5vw, 34px);
+    margin: 0 0 15px;
+}
+
+.evolucion-intro p:last-child {
+    max-width: none;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+.evolucion {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 15px;
+}
+
+
+/* TARJETA */
+
+.evolucion .card {
+ .evolucion .card {
+    width: 100%;
     background-color: #FCFBFF;
     border: 1px solid #CFC9E9;
-    padding: 8px;
-    height: 100%;
+    border-radius: 12px;
     overflow: hidden;
 }
-
-.av-ficha::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 35px;
-    height: 4px;
-    background-color: #b7ed32;
-    z-index: 2;
 }
 
-.av-ficha:hover {
-    color: #171324;
-    border-color: #8001FF;
-}
+/* IMAGEN */
 
-
-/* IMAGENES */
-
-.av-imagen-contenedor {
-    position: relative;
-    overflow: hidden;
-    background-color: #21172e;
-}
-
-.av-imagen-contenedor img {
+.evolucion .card img {
     display: block;
     width: 100%;
-    height: 340px;
-    object-fit: cover;
-    transition: transform 0.4s, filter 0.4s;
+    height: auto;
+    border-bottom: 1px solid #CFC9E9;
 }
 
-/* La primera imagen tiene más protagonismo */
+/* TEXTO */
 
-.av-ficha-grande .av-imagen-contenedor img {
-    height: 420px;
+.evolucion .card-body {
+    padding: 25px 30px 30px;
 }
 
-.av-ficha:hover .av-imagen-contenedor img {
-    transform: scale(1.04);
-    filter: saturate(1.15);
+.evolucion .card-title {
+    color: #8001FF;
+    font-size: 22px;
+    margin-bottom: 12px;
 }
 
-
-/* ETIQUETAS SOBRE LAS IMAGENES */
-
-.av-numero {
-    position: absolute;
-    top: 12px;
-    left: 12px;
-    background-color: #8001FF;
-    color: white;
-    font-size: 12px;
-    padding: 7px 10px;
-    letter-spacing: 1px;
-}
-
-.av-tipo {
-    position: absolute;
-    bottom: 12px;
-    left: 12px;
-    background-color: #b7ed32;
+.evolucion .card-text {
     color: #171324;
-    padding: 6px 9px;
-    font-size: 10px;
-    font-weight: bold;
-    letter-spacing: 1px;
+    line-height: 1.7;
+    margin-bottom: 0;
 }
 
-.av-marca {
-    position: absolute;
-    right: 12px;
-    top: 12px;
-    color: white;
-    border: 1px solid white;
-    padding: 6px 9px;
-    font-size: 11px;
-    letter-spacing: 1px;
-}
-
-
-/* INFORMACION DE LAS FICHAS */
-
-.av-ficha-texto {
-    padding: 18px 12px 12px;
-}
-
-.av-categoria {
-    font-size: 10px;
-    letter-spacing: 1.5px;
-    color: #8001FF;
-    margin-bottom: 10px;
-}
-
-.av-ficha-texto h2 {
-    font-size: 24px;
-    font-weight: normal;
-    color: #8001FF;
-    margin-bottom: 10px;
-}
-
-.av-ficha-texto p:not(.av-categoria) {
-    font-size: 14px;
-    line-height: 23px;
-    margin-bottom: 15px;
-}
-
-.av-coordenada {
-    display: block;
-    border-top: 1px dashed #CFC9E9;
-    padding-top: 10px;
-    font-size: 10px;
-    letter-spacing: 1px;
-    color: #777080;
-}
-
-
-/* INTERVENCION GRAFICA */
-
-.av-item:nth-child(2) .av-ficha {
-    transform: rotate(1deg);
-}
-
-.av-item:nth-child(3) .av-ficha {
-    transform: rotate(-1deg);
-}
-
-.av-item:nth-child(2) .av-ficha:hover,
-.av-item:nth-child(3) .av-ficha:hover {
-    transform: rotate(0deg);
-}
-
-
-/* MENSAJE SIN RESULTADOS */
-
-.av-vacio {
-    padding: 25px;
-    border: 1px dashed #8001FF;
-    color: #8001FF;
-    font-size: 14px;
-    text-align: center;
-}
-
-
-/* VENOBOX */
-
-.vbox-container {
-    background-color: rgba(15, 5, 25, 0.96);
-}
-
-
-/* RESPONSIVE */
-
-@media (max-width: 991px) {
-
-    .av-item:nth-child(2),
-    .av-item:nth-child(3),
-    .av-item:nth-child(4) {
-        margin-top: 0;
-    }
-
-    .av-ficha-grande .av-imagen-contenedor img {
-        height: 340px;
-    }
-
-    .av-imagen-contenedor img {
-        height: 320px;
-    }
-
-}
+/* CELULARES */
 
 @media (max-width: 576px) {
 
-    .av-intro {
-        margin-top: 30px;
+    .evolucion {
+        margin: 40px auto;
     }
 
-    .av-filtros {
-        align-items: flex-start;
+    .evolucion .card-body {
+        padding: 20px;
     }
 
-    .av-filtros-titulo {
-        width: 100%;
-        margin-bottom: 5px;
-    }
-
-    .av-ficha-grande .av-imagen-contenedor img,
-    .av-imagen-contenedor img {
-        height: 280px;
-    }
-
-    .av-item:nth-child(2) .av-ficha,
-    .av-item:nth-child(3) .av-ficha {
-        transform: none;
+    .evolucion .card-title {
+        font-size: 19px;
     }
 
 }
-/* PIE DE PAGINA */
-
-footer {
-    margin-top: 50px;
-    border-top: 1px solid #d6c9ed;
-    background-color: #fcfbff;
-    font-size: 16px;
-}
-
-footer a {
-    color: #8500ff;
-    text-decoration: none;
-}
-
-footer a:hover {
-    text-decoration: underline;
-}
-
-
-/* RESPONSIVE */
-
-@media (max-width: 991px) {
-
-    .av-item:nth-child(2),
-    .av-item:nth-child(3),
-    .av-item:nth-child(4) {
-        margin-top: 0;
-    }
-
-    .av-ficha-grande .av-imagen-contenedor img {
-        height: 340px;
-    }
-
-    .av-imagen-contenedor img {
-        height: 320px;
-    }
-
-}
-
-@media (max-width: 576px) {
-
-    .av-intro {
-        margin-top: 30px;
-    }
-
-    .av-titulo {
-        font-size: 33px;
-    }
-
-    .av-filtros {
-        align-items: flex-start;
-    }
-
-    .av-filtros-titulo {
-        width: 100%;
-        margin-bottom: 5px;
-    }
-
-    .av-ficha-grande .av-imagen-contenedor img,
-    .av-imagen-contenedor img {
-        height: 280px;
-    }
-
-    .av-item:nth-child(2) .av-ficha,
-    .av-item:nth-child(3) .av-ficha {
-        transform: none;
-    }
-
-    .av-cierre {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-}
-
-
 /* ==========================================
    MÚSICA
 ========================================== */
