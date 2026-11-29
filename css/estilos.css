@@ -982,3 +982,93 @@ footer a:hover {
 
 }
 
+
+/* ==========================================
+   MÚSICA
+========================================== */
+
+
+/* INTRODUCCIÓN */
+
+.musica-intro {
+    margin: 45px auto;
+}
+
+.musica-intro h1 {
+    margin-bottom: 16px;
+}
+
+.musica-intro p {
+    line-height: 1.7;
+}
+
+
+/* IDENTIDAD MUSICAL */
+
+.musica-identidad {
+    margin-top: 50px;
+}
+
+.musica-etiqueta {
+    color: #8001FF;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.musica-identidad h2,
+.musica-discografia h2,
+.musica-colaboraciones h2 {
+    margin-bottom: 20px;
+}
+
+.musica-identidad > p:not(.musica-etiqueta) {
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+
+/* BLOQUES DE IDENTIDAD */
+
+.musica-bloque {
+    margin-top: 45px;
+}
+
+.musica-texto {
+    line-height: 1.7;
+}
+
+.musica-texto h3 {
+    margin-bottom: 15px;
+}
+
+.musica-imagen {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+
+/* EXPERIMENTACIÓN SONORA */
+
+.musica-experimentacion {
+    padding: 25px 0;
+}
+
+
+/* ADAPTACIÓN PARA TABLET Y COMPUTADORA */
+
+@media (min-width: 768px) {
+
+    .musica-imagen {
+        height: 380px;
+        margin-bottom: 0;
+    }
+
+    .musica-bloque {
+        margin-top: 60px;
+    }
+
+}
