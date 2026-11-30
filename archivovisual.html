@@ -13,94 +13,291 @@
 
 <body>
 
-    <!-- ENCABEZADO -->
-    <header>
-
-        <nav class="navbar navbar-expand-lg">
-
-            <div class="container py-4">
-
-                <a href="index.html" class="navbar-brand">
-                    <img src="imagenes/logo.png" alt="Logo de Gorillaz" class="logo">
-                </a>
-
-                <button class="navbar-toggler" type="button"
-                    data-bs-toggle="collapse"
-                    data-bs-target="#menuPrincipal"
-                    aria-controls="menuPrincipal"
-                    aria-expanded="false"
-                    aria-label="Abrir menú">
-
-                    <span class="navbar-toggler-icon"></span>
-
-                </button>
-
-                <div class="collapse navbar-collapse" id="menuPrincipal">
-
-                    <ul class="navbar-nav ms-auto">
-
-                        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
-                        <li class="nav-item"><a class="nav-link" href="personajes.html">Personajes</a></li>
-                        <li class="nav-item"><a class="nav-link" href="historia1.html">Historia 1</a></li>
-                        <li class="nav-item"><a class="nav-link" href="historia2.html">Historia 2</a></li>
-                        <li class="nav-item"><a class="nav-link" href="historia3.html">Historia 3</a></li>
-                        <li class="nav-item"><a class="nav-link" href="musica.html">Música</a></li>
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="archivovisual.html">
-                                Archivo visual
-                            </a>
-                        </li>
-                        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
-                        <li class="nav-item"><a class="nav-link" href="creditos.html">Créditos</a></li>
-
-                    </ul>
-
-                </div>
-
+   <!-- ENCABEZADO -->
+<header>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container py-4">
+ 
+            <!-- Logo -->
+            <a href="index.html" class="navbar-brand text-decoration-none">
+                <img src="imagenes/logo.png" alt="logo de gorillaz" class="logo">
+            </a>
+ 
+            <!-- Botón del menú hamburguesa -->
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal"
+                aria-expanded="false"
+                aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+ 
+            <!-- Menú de navegación -->
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="personajes.html">Personajes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="historia1.html">Historia 1</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="historia2.html">Historia 2</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="historia3.html">Historia 3</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="musica.html">Música</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="archivovisual.html">Archivo visual</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="creditos.html">Créditos</a>
+                    </li>
+                </ul>
             </div>
-
-        </nav>
-
-    </header>
-    <section class="evolucion">
-
-        <div class="evolucion-intro">
-            <p class="evolucion-numero">ARCHIVO 007 / EVOLUCIÓN VISUAL</p>
-
-            <h1>Evolución estética de los personajes</h1>
-
-            <p>
-                Un recorrido por los cambios visuales de 2-D, Noodle,
-                Russel y Murdoc a lo largo de las distintas etapas
-                de la banda, desde sus primeros trazos hasta hoy.
-            </p>
         </div>
+    </nav>
+</header>
+ 
+   
+<!-- CONTENIDO PRINCIPAL -->
+<main class="container py-5">
 
-        <div class="card">
+    <!-- PRESENTACIÓN -->
+    <section class="personajes-intro mb-5">
 
-            <img src="imagenes/evolucion-personajes.jpeg"
-                 alt="Evolución estética de los personajes de Gorillaz">
+        <p>ARCHIVO 007 / EXPERIMENTACIÓN</p>
 
-            <div class="card-body">
+        <h1>Experimentación visual</h1>
 
-                <h2 class="card-title">
-                    Una identidad en transformación
-                </h2>
-
-                <p class="card-text">
-                    Desde sus primeros diseños, de trazos simples y aspecto
-                    caricaturesco, los personajes de Gorillaz fueron
-                    transformando su apariencia. Con cada álbum, sus rasgos,
-                    vestimentas y estilos visuales se renovaron, incorporando
-                    nuevas técnicas y formas de ilustración. Esta evolución
-                    acompañó los cambios musicales y narrativos de la banda.
-                </p>
-
-            </div>
-
-        </div>
+        <p>
+            Detrás del universo visual de Gorillaz existe un proceso
+            creativo que combina ilustración, diseño gráfico y animación.
+            Este archivo reúne diferentes etapas y recursos utilizados
+            para construir la identidad visual de la banda y sus personajes.
+        </p>
 
     </section>
+
+
+    <!-- 01. CREACIÓN DE PERSONAJES -->
+    <section class="ficha-personaje mb-5">
+
+        <div class="row align-items-stretch g-0">
+
+            <div class="col-md-6">
+                <img src="imagenes/boceto-hewlett-02.jpeg"
+                     alt="Bocetos y diseños de personajes de Gorillaz"
+                     class="personaje-imagen">
+            </div>
+
+            <div class="col-md-6">
+                <div class="personaje-info">
+
+                    <p>EXP. 001 / ILUSTRACIÓN</p>
+
+                    <h2>Creación de personajes</h2>
+
+                    <p>
+                        El diseño de los personajes comienza con una serie
+                        de bocetos y exploraciones gráficas. Se prueban
+                        diferentes siluetas, proporciones, expresiones
+                        faciales y combinaciones de colores hasta definir
+                        su apariencia. Este proceso permite construir la
+                        personalidad visual de cada integrante y lograr
+                        que tenga una identidad reconocible.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- 02. STORYBOARD -->
+    <section class="ficha-personaje mb-5">
+
+        <div class="row align-items-stretch g-0">
+
+            <div class="col-md-6 order-md-2">
+                <img src="imagenes/boceto-feel-good-inc.jpg"
+                     alt="Storyboard de un videoclip de Gorillaz"
+                     class="personaje-imagen">
+            </div>
+
+            <div class="col-md-6 order-md-1">
+                <div class="personaje-info">
+
+                    <p>EXP. 002 / NARRATIVA VISUAL</p>
+
+                    <h2>Diseño de storyboard</h2>
+
+                    <p>
+                        Antes de realizar un videoclip, las escenas se
+                        organizan mediante storyboards que anticipan cómo
+                        se desarrollará la narración. A través de dibujos
+                        y viñetas se establecen los encuadres, las acciones,
+                        los movimientos y la composición de cada escena.
+                        Estos esquemas funcionan como una guía visual
+                        para la posterior producción audiovisual.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- 03. IDENTIDAD GRÁFICA -->
+    <section class="ficha-personaje mb-5">
+
+        <div class="row align-items-stretch g-0">
+
+            <div class="col-md-6">
+                <img src="imagenes/logo-01.jpg"
+                     alt="Variaciones del logotipo de Gorillaz"
+                     class="personaje-imagen">
+            </div>
+
+            <div class="col-md-6">
+                <div class="personaje-info">
+
+                    <p>EXP. 003 / DISEÑO GRÁFICO</p>
+
+                    <h2>Identidad gráfica</h2>
+
+                    <p>
+                        El logotipo es uno de los elementos que identifican
+                        visualmente a Gorillaz. A lo largo de sus distintas
+                        etapas, su diseño presenta modificaciones
+                        tipográficas, formales y cromáticas que acompañan
+                        la estética de cada álbum. Estas variaciones
+                        permiten observar cómo la identidad gráfica
+                        se adapta y transforma sin perder su reconocimiento.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- 04. DISEÑO DE ESCENARIOS -->
+    <section class="ficha-personaje mb-5">
+
+        <div class="row align-items-stretch g-0">
+
+            <div class="col-md-6 order-md-2">
+                <img src="imagenes/kong-studios.jpeg"
+                     alt="Diseños conceptuales de escenarios de Gorillaz"
+                     class="personaje-imagen">
+            </div>
+
+            <div class="col-md-6 order-md-1">
+                <div class="personaje-info">
+
+                    <p>EXP. 004 / ARTE CONCEPTUAL</p>
+
+                    <h2>Diseño de escenarios</h2>
+
+                    <p>
+                        Los escenarios forman parte fundamental del universo
+                        ficticio de Gorillaz. Espacios como Kong Studios
+                        y Plastic Beach cuentan con diseños propios que
+                        combinan ilustración, arquitectura imaginaria
+                        y elementos de la cultura urbana. A través de
+                        bocetos y arte conceptual se construyen ambientes
+                        que acompañan las historias de los personajes
+                        y amplían su mundo visual.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- 05. PROCESO DE ANIMACIÓN -->
+    <section class="ficha-personaje mb-5">
+
+        <div class="row align-items-stretch g-0">
+
+            <div class="col-md-6">
+                <img src="imagenes/boceto-01.jpg"
+                     alt="Pruebas de animación de personajes de Gorillaz"
+                     class="personaje-imagen">
+            </div>
+
+            <div class="col-md-6">
+                <div class="personaje-info">
+
+                    <p>EXP. 005 / ANIMACIÓN</p>
+
+                    <h2>Proceso de animación</h2>
+
+                    <p>
+                       Las ilustraciones estáticas atraviesan diferentes etapas hasta convertirse en imágenes en movimiento. A través de una sucesión de dibujos se representan distintas posiciones, gestos y movimientos de los personajes. En esta secuencia de Noodle se puede observar cómo pequeñas variaciones en cada ilustración permiten construir un movimiento continuo, dando vida al personaje mediante la animación.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- 06. INFLUENCIAS VISUALES -->
+    <section class="ficha-personaje mb-5">
+
+        <div class="row align-items-stretch g-0">
+
+            <div class="col-md-6 order-md-2">
+                <img src="imagenes/comic.jpg"
+                     alt="Referencias gráficas e influencias artísticas"
+                     class="personaje-imagen">
+            </div>
+
+            <div class="col-md-6 order-md-1">
+                <div class="personaje-info">
+
+                    <p>EXP. 007 / REFERENCIAS</p>
+
+                    <h2>Influencias visuales</h2>
+
+                    <p>
+                        La estética de Gorillaz combina referencias
+                        provenientes del cómic, la ilustración, la
+                        animación y la cultura urbana. El trabajo de
+                        Jamie Hewlett recupera recursos gráficos como
+                        las líneas expresivas, las proporciones exageradas
+                        y los rasgos caricaturescos. Estas influencias
+                        se mezclan para construir un lenguaje visual
+                        propio que diferencia al proyecto de otras
+                        propuestas musicales.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
    
     <footer class="container py-4 text-center">
         <p>Proyecto académico — Informática General 2026</p>
