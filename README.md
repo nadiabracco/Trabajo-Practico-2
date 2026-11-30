@@ -51,4 +51,4 @@ Las fuentes consultadas y el origen de los materiales utilizados se detallan en 
 
 ## Documentación del proyecto
 
-[PDF de documentación](REEMPLAZAR-POR-EL-ENLACE-O-RUTA-DEL-PDF)
+[PDF de documentación](./documentacion.pdf)
