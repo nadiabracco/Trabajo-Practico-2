@@ -1,4 +1,4 @@
-// Seleccionamos los botones y los bloques de historia
+// Seleccionamos los botones y los bloques
 const botones = document.querySelectorAll(".filtro-btn");
 const bloques = document.querySelectorAll(".historia-bloque");
 
@@ -8,7 +8,10 @@ botones.forEach(function(boton) {
     boton.addEventListener("click", function() {
 
         // Obtenemos la categoría del botón
-        let filtro = boton.dataset.filtro;
+        let filtro = boton.dataset.filtro; 
+        
+        //datased permite acceder a atributos personalizados que comienzan con data-
+        //.filtro: indica que queremos obtener el valor del atributo data-filtro.
 
         // Recorremos los bloques de historia
         bloques.forEach(function(bloque) {
