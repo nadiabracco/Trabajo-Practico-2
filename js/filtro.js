@@ -14,7 +14,7 @@ botones.forEach(function(boton) {
         bloques.forEach(function(bloque) {
 
             if (filtro === "todos" || bloque.dataset.categoria === filtro) {
-                bloque.style.display = "block";
+                bloque.style.display = "";
             } else {
                 bloque.style.display = "none";
             }
