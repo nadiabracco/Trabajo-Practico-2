@@ -302,6 +302,7 @@ footer a:hover {
 }
 
 
+
 /* =================================
    PÁGINA DE PERSONAJES
    MOBILE FIRST
@@ -322,7 +323,9 @@ footer a:hover {
 }
 
 
-/* FICHAS */
+/* =================================
+   FICHAS DE PERSONAJES
+================================= */
 
 .ficha-personaje {
     max-width: 1200px;
@@ -335,8 +338,6 @@ footer a:hover {
 
 
 /* IMÁGENES */
-
-/* Estilos base: celulares */
 
 .personaje-imagen {
     display: block;
@@ -371,10 +372,94 @@ footer a:hover {
 
 
 /* =================================
+   EXPLORAR HISTORIAS
+================================= */
+
+/* PRESENTACIÓN */
+
+.universo-historias {
+    max-width: 1200px;
+    margin: 70px auto 30px;
+    padding-top: 40px;
+    border-top: 1px solid #CFC9E9;
+}
+
+.universo-historias-intro {
+    margin-bottom: 30px;
+}
+
+.universo-historias-intro h2 {
+    margin-bottom: 16px;
+}
+
+.universo-historias-intro p {
+    line-height: 1.7;
+}
+
+
+/* TARJETAS */
+
+.historia-tarjeta {
+    height: 100%;
+    background-color: #FCFBFF;
+    border: 1px solid #CFC9E9;
+    overflow: hidden;
+}
+
+
+/* IMÁGENES */
+
+.historia-tarjeta img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+
+/* INFORMACIÓN */
+
+.historia-tarjeta-info {
+    padding: 20px;
+}
+
+.historia-tarjeta-info p:first-child {
+    color: #8001FF;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.historia-tarjeta-info h3 {
+    color: #171324;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.historia-tarjeta-info p {
+    color: #171324;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.historia-tarjeta-info a {
+    color: #8001FF;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.historia-tarjeta-info a:hover {
+    text-decoration: underline;
+}
+
+
+/* =================================
    TABLETS Y ESCRITORIO
 ================================= */
 
 @media (min-width: 768px) {
+
+    /* PERSONAJES */
 
     .personaje-imagen {
         height: 380px;
@@ -386,6 +471,13 @@ footer a:hover {
 
     .personaje-info h2 {
         font-size: 30px;
+    }
+
+
+    /* HISTORIAS */
+
+    .historia-tarjeta img {
+        height: 250px;
     }
 
 }
