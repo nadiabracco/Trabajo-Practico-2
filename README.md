@@ -10,6 +10,8 @@ Trabajo práctico de Informática General (2026), cátedra Drelichman, Licenciat
 - Ayelen Juarez
 - Nadia Bracco
 
+*grupo12
+
 ## Artista / colectivo
 
 **Gorillaz**, banda virtual creada por Damon Albarn y Jamie Hewlett.
@@ -51,4 +53,4 @@ Las fuentes consultadas y el origen de los materiales utilizados se detallan en 
 
 ## Documentación del proyecto
 
-[PDF de documentación](REEMPLAZAR-POR-EL-ENLACE-O-RUTA-DEL-PDF)
+[PDF de documentación](./documentacion.pdf)](https://docs.google.com/document/d/1YSbvys6NSQEU-Z744dJLLqTk7II1vpQxJZovPJj8Foc/edit?usp=sharing)
