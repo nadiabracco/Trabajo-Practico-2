@@ -183,14 +183,14 @@ footer a:hover {
    FORMULARIO COMO "FICHA" DE ARCHIVO
    ================================================ */
 
-/* ---------- Contenedor ---------- */
+
 #contacto {
     max-width: 700px;
     margin: 0 auto;
     padding: 0 1rem;
 }
 
-/* ---------- La tarjeta: blanca, borde fino lavanda, sin sombras ---------- */
+
 #form-contacto {
     width: 100%;
     margin-top: 2rem;
@@ -201,7 +201,7 @@ footer a:hover {
     counter-reset: campo; /* para numerar los campos 01, 02, 03... */
 }
 
-/* ---------- Etiquetas numeradas, en violeta (como "01 / LOS PRIMEROS ACCIDENTES") ---------- */
+
 #form-contacto .form-label {
     counter-increment: campo;
     font-size: 0.8rem;
@@ -215,7 +215,7 @@ footer a:hover {
     content: counter(campo, decimal-leading-zero) " / ";
 }
 
-/* ---------- Campos: caja con borde fino ---------- */
+
 .form-control,
 .form-select {
     background-color: #FFFFFF;
@@ -231,7 +231,7 @@ footer a:hover {
     box-shadow: none;
 }
 
-/* ---------- Radios y checkbox ---------- */
+
 .form-check-input {
     border: 1px solid #8001FF;
 }
@@ -249,7 +249,7 @@ footer a:hover {
     font-size: 0.95rem;
 }
 
-/* ---------- Botón ---------- */
+
 #form-contacto .btn-primary {
     background-color: #8001FF;
     border-color: #8001FF;
@@ -261,7 +261,7 @@ footer a:hover {
     border-color: #6300C7;
 }
 
-/* ---------- Mensaje de éxito: misma tarjeta, con borde violeta ---------- */
+
 .alert-success {
     background-color: #FFFFFF;
     border: 1px solid #8001FF;
@@ -269,7 +269,7 @@ footer a:hover {
     color: #171324;
 }
 
-/* ---------- Estados de validación (los agrega y saca el JavaScript) ---------- */
+
 .form-control.valido,
 .form-select.valido {
     border-color: green;
@@ -284,7 +284,7 @@ footer a:hover {
     border-color: red;
 }
 
-/* ---------- Mensajes de error: ocultos hasta que el JS agrega la clase "visible" ---------- */
+
 .mensaje-error {
     display: none;
     color: red;
@@ -296,7 +296,7 @@ footer a:hover {
     display: block;
 }
 
-/* ---------- Ocultar elementos (mensaje de éxito) ---------- */
+
 .oculto {
     display: none;
 }
@@ -609,7 +609,7 @@ footer a:hover {
    CRÉDITOS — 
  ===================*/
 
-/* ---------- Contenedor de la página ---------- */
+
 .contenedor-pagina {
     max-width: 1200px;
     margin: 0 auto;
@@ -622,14 +622,14 @@ footer a:hover {
     font-weight: 400;
 }
 
-/* ---------- Autoras: tarjeta con foto chica y datos al costado ---------- */
+
 .lista-autores {
     margin-top: 2.5rem;
 }
 
 .archivo-autor {
     display: flex;
-    align-items: center;      /* foto y texto centrados verticalmente */
+    align-items: center;    
     gap: 2.5rem;
     padding: 2rem;
     background-color: #FDFCFF;
@@ -637,7 +637,7 @@ footer a:hover {
     margin-bottom: 2.5rem;
 }
 
-/* La segunda autora lleva la foto a la derecha (se agrega la clase "invertido" en el HTML) */
+
 .archivo-autor.invertido {
     flex-direction: row-reverse;
 }
@@ -646,8 +646,8 @@ footer a:hover {
 .archivo-foto {
     width: 220px;
     height: 275px;
-    flex-shrink: 0;           /* no se achica si el texto es largo */
-    object-fit: cover;        /* recorta la foto para llenar el espacio sin deformarla */
+    flex-shrink: 0;           
+    object-fit: cover;      
     object-position: center 20%;
     border: 1px solid #CFC9E9;
 }
@@ -672,7 +672,7 @@ footer a:hover {
     line-height: 1.6;
 }
 
-/* ---------- Fichas (proceso y fuentes): tarjeta de texto ---------- */
+
 .ficha {
     margin-top: 2.5rem;
     padding: 2rem;
@@ -680,7 +680,6 @@ footer a:hover {
     border: 1px solid #CFC9E9;
 }
 
-/* El texto de data-ficha se muestra arriba, como las etiquetas "01 / ..." de Historia */
 .ficha::before {
     content: attr(data-ficha);
     display: block;
@@ -715,7 +714,7 @@ footer a:hover {
     margin-bottom: 0.4rem;
 }
 
-/* ---------- Celular: la foto pasa arriba (centrada) y el texto abajo ---------- */
+
 @media (max-width: 768px) {
     .archivo-autor,
     .archivo-autor.invertido {
